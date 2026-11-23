@@ -180,7 +180,7 @@ setTimeout(() => {
 
   const worldView = { center: [18, 25], zoom: 2 };
   const locations = [
-    { country: 'au', count: 8, name: 'Australia', place: 'Melbourne', lat: -37.8136, lng: 144.9631, align: '' },
+    { country: 'au', count: 9, name: 'Australia', place: 'Melbourne', lat: -37.8136, lng: 144.9631, align: '' },
     { country: 'kr', count: 7, name: 'Korea', place: 'Seoul', lat: 37.5665, lng: 126.9780, align: '' },
     { country: 'it', count: 2, name: 'Italy', place: 'Rome', lat: 41.9028, lng: 12.4964, align: 'is-label-right' },
     { country: 'us', count: 1, name: 'United States', place: 'Pittsburgh', lat: 40.4406, lng: -79.9959, align: '' },
