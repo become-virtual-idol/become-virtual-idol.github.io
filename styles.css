@@ -1344,6 +1344,64 @@ footer {
   margin: 0;
 }
 
+.sponsors-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.sponsors-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.sponsor-card {
+  padding: 16px 20px;
+  border-radius: 22px;
+  background: #fff;
+  border: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sponsor-card img {
+  display: block;
+  height: 56px;
+  width: auto;
+  max-width: 100%;
+}
+
+/* Small-looking logo: show larger */
+.sponsor-card img.logo-lg {
+  height: 64px;
+}
+
+/* Very wide logos: slightly lower so the row fits on one line */
+.sponsor-card img.logo-wide {
+  height: 48px;
+}
+
+/* IITP: a bit larger than the other wide logos */
+.sponsor-card img.logo-iitp {
+  height: 55px;
+}
+
+/* SBS Australia: blockier logo, shown larger to match SBS Korea's visual size */
+.sponsor-card img.logo-sbs-au {
+  height: 70px;
+}
+
+/* MSIT card: less white border, larger logo */
+.sponsor-card.sponsor-card-tight {
+  padding: 8px 12px;
+}
+
+.sponsor-card.sponsor-card-tight img.logo-lg {
+  height: 80px;
+}
+
 .organizers-contact {
   margin-top: 64px;
   padding: 44px 40px;
@@ -1623,6 +1681,38 @@ footer {
 
   .organizers-grid {
     grid-template-columns: repeat(2, 1fr);
+  }
+
+  .sponsor-card {
+    padding: 12px 16px;
+  }
+
+  .sponsor-card img {
+    height: 40px;
+  }
+
+  .sponsor-card img.logo-lg {
+    height: 46px;
+  }
+
+  .sponsor-card img.logo-wide {
+    height: 34px;
+  }
+
+  .sponsor-card img.logo-iitp {
+    height: 39px;
+  }
+
+  .sponsor-card img.logo-sbs-au {
+    height: 50px;
+  }
+
+  .sponsor-card.sponsor-card-tight {
+    padding: 6px 10px;
+  }
+
+  .sponsor-card.sponsor-card-tight img.logo-lg {
+    height: 52px;
   }
 
   .organizers-contact {
