@@ -173,6 +173,10 @@ nav a:hover {
   font-size: .76rem;
 }
 
+.location {
+  font-size: 1.2rem;
+}
+
 .hero-title,
 h2 {
   font-family: "Space Grotesk", sans-serif;
